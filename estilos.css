@@ -1,0 +1,12 @@
+html{
+    background-color: #6495ED;
+}
+header{
+    background-color: aqua;
+}
+img{
+    min-width: 100%;
+    display: block;
+    height: auto;
+    border-radius: 18px;
+}
